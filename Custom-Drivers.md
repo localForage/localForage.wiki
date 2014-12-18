@@ -1,0 +1,5 @@
+localForage supports IndexedDB, WebSQL, and localStorage out of the box, but you can extend it with your own custom data store. This is mostly useful if you like localForage's API and want to use it in something like a [Chrome Web Store App](https://github.com/mozilla/localForage/pull/299).
+
+## Available Custom Drivers:
+
+* TODO: Add some!
