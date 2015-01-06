@@ -2,4 +2,4 @@ localForage supports IndexedDB, WebSQL, and localStorage out of the box, but you
 
 ## Available Custom Drivers:
 
-* TODO: Add some!
+* [sessionStorage](https://github.com/thgreasi/localForage-sessionStorageWrapper) by @thgreasi
