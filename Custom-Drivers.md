@@ -3,3 +3,5 @@ localForage supports IndexedDB, WebSQL, and localStorage out of the box, but you
 ## Available Custom Drivers:
 
 * [sessionStorage](https://github.com/thgreasi/localForage-sessionStorageWrapper) by [@thgreasi](https://github.com/thgreasi)
+
+* [Cordova-sqlite-storage](https://github.com/Ecostack/localForage-cordova-sqlite-plugin) by [@Ecostack](https://github.com/Ecostack)
